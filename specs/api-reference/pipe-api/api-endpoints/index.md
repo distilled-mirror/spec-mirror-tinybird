@@ -48,7 +48,6 @@ curl -X POST \
         "created_at": "2019-09-03 19:56:03.704840",
         "updated_at": "2019-09-04 07:05:53.191437",
         "version": 0,
-        "project": null,
         "result": null,
         "ignore_sql_errors": false
     }],

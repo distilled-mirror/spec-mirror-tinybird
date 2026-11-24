@@ -312,7 +312,6 @@ The token you use to query the available Data Sources will determine what Data S
         "created_at": "2019-11-13 13:53:05.340975",
         "updated_at": "2022-02-11 13:11:19.464343",
         "version": 0,
-        "project": null,
         "headers": {},
         "shared_with": [
             "89496c21-2bfe-4775-a6e8-97f1909c8fff"

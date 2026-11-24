@@ -166,7 +166,6 @@ curl \
         "statistics": null,
         "replicated": false,
         "version": 0,
-        "project": null,
         "used_by": []
     },
     "query_id": "01HSZ9WJES5QEZZM4TGDD3YFZ2",
@@ -242,7 +241,6 @@ You will get a JSON response with the details of the Job, including the `kind`, 
     "updated_at": "2024-07-22 11:48:52.726243",
     "replicated": true,
     "version": 0,
-    "project": null,
     "headers": {
     "cached_delimiter": ","
     },

@@ -1,5 +1,5 @@
 ---
-last_updated: "2026-11-04T12:15:44.000Z"
+last_updated: "2026-11-23T16:04:00.000Z"
 title: Sink Pipes API Reference
 meta:
     description: The Sink Pipes API allows you to create, delete, schedule, and trigger Sink Pipes.
@@ -129,7 +129,6 @@ curl \
             "created_at": "2024-01-18 12:57:36.503843",
             "updated_at": "2024-01-18 12:57:36.503843",
             "version": 0,
-            "project": null,
             "result": null,
             "ignore_sql_errors": false,
             "node_type": "sink",
@@ -202,7 +201,6 @@ Successful response example
             "created_at": "2024-01-18 12:57:36.503843",
             "updated_at": "2024-01-19 09:27:12.069649",
             "version": 0,
-            "project": null,
             "result": null,
             "ignore_sql_errors": false,
             "node_type": "standard",
@@ -293,7 +291,6 @@ curl \
     "created_at": "2024-01-18 12:57:36.503843",
     "updated_at": "2024-01-19 09:27:12.069649",
     "version": 0,
-    "project": null,
     "result": null,
     "ignore_sql_errors": false,
     "node_type": "sink",

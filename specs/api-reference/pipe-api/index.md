@@ -256,7 +256,6 @@ Pipes in the response will be the ones that are accessible using a particular to
             "created_at": "2022-11-10 12:39:47.852303",
             "updated_at": "2022-11-10 12:46:54.066133",
             "version": 0,
-            "project": null,
             "result": null,
             "ignore_sql_errors": false
             "node_type": "default"
