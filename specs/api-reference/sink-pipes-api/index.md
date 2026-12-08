@@ -1,5 +1,5 @@
 ---
-last_updated: "2026-11-23T16:04:00.000Z"
+last_updated: "2026-11-23T17:59:14.000Z"
 title: Sink Pipes API Reference
 meta:
     description: The Sink Pipes API allows you to create, delete, schedule, and trigger Sink Pipes.
