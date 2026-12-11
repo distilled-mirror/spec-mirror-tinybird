@@ -1,5 +1,5 @@
 ---
-last_updated: "2026-11-04T12:15:44.000Z"
+last_updated: "2026-12-10T11:33:05.000Z"
 title: Jobs API Reference
 meta:
     description: With the Jobs API, you can list the jobs for the last 48 hours or the last 100 jobs and also get the details for a specific job.
@@ -39,6 +39,11 @@ The `statistics` fields shows:
 
 - `row_count`: For import and populate jobs, it shows the number of rows of the Data Source. In case of a query job, it shows the number of rows returned by the query. 
 - `bytes`: For import and populate jobs, it shows the amount of bytes of the target Data Source. In case of a query job, the size, in bytes, returned by the query.
+
+Sink jobs include a `progress` field:
+
+- While the job is `working`: `read_rows`, `total_rows_approx`, `written_rows`, `written_bytes`, `elapsed_seconds`, `progress_percentage`, and `estimated_remaining_seconds`. `total_rows_approx` is an estimate, so `progress_percentage` and `estimated_remaining_seconds` are approximate.
+- When the job is `done`: `read_rows`, `written_rows`, `written_bytes`, and `progress_percentage` (100).
 
 The `quarantine_rows` field shows the number of rows in the quarantine Data Source. Those that don't match the schema but can still be parsed, while the `invalid_lines` field shows the number of rows that can't be properly parsed.
 
