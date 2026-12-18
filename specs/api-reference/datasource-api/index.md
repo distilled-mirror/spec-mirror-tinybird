@@ -1,5 +1,5 @@
 ---
-last_updated: "2026-05-29T14:27:44.000Z"
+last_updated: "2026-12-15T14:39:26.000Z"
 title: Data Sources API Reference
 meta:
     description: The Data Source API enables you to create, manage and import data into your Data Sources.
@@ -17,6 +17,8 @@ Adding or modifying pipes or data sources in [Tinybird Local](/forward/core-conc
 {% /callout %}
 
 All endpoints require authentication using a Token with the appropriate scope.
+
+For URL imports and file analysis, supply one HTTP or HTTPS URL. The URL and its redirect destinations cannot contain raw (unencoded) `|`, `{`, or `}` characters. You can use the percent-encoded forms `%7C`, `%7B`, and `%7D`.
 
 ## POST /v0/datasources/?
 
