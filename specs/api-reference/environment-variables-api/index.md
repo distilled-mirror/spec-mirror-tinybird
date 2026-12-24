@@ -1,5 +1,5 @@
 ---
-last_updated: "2026-11-04T12:15:44.000Z"
+last_updated: "2026-12-22T11:53:41.000Z"
 title: Environment Variables API
 meta:
     description: The Environment Variables API allows you to create, update, delete and list environment variables that can be used in Pipes in a Workspace.
@@ -16,6 +16,8 @@ Environment variables allow you to store sensitive information, such as access s
 
 {% callout type="info" %}
 Using the Environment Variables API requires a Workspace admin token.
+
+If you use a member's own token in the main Workspace, only members with the Admin role can create, update, or delete environment variables.
 {% /callout %}
 
 ## Environment variable types {% id="environment-variables-types" %}
